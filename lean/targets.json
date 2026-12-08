@@ -24,6 +24,30 @@
           "value": "该界约束正速率单向循环的两个标度电流累积量比值之差。上确界条件确定了所有有限循环大小共用的最优常数。"
         }
       },
+      "review": {
+        "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+        "correspondence": {
+          "conclusion": "Every admissible S(k)-K(k) is at most B = 3(107+51√17)/2048. B is the least upper bound of precisely those actual values over all finite sizes.",
+          "correspondence": "The first conjunct gives the all-rate inequality with the positive square-root branch of Eq. (78). The second conjunct uses the same rates, difference and endpoint, with membership witnessed by a size and a concrete admissible rate vector.",
+          "definitions": "For j=1,2,3,4, R_j is the sum of j-th powers of reciprocal forward rates. Eqs. (3) and (4) divide scaled cumulant 3 by 1 and 4 by 2. Substitution of Appendix Eqs. (A.1) through (A.4) with waiting-time cumulants (R_1,R_2,2R_3,6R_4) from Eqs. (A.7) through (A.10) gives the exact two Lean definitions.",
+          "hypotheses": "Every natural N ≥ 2 and every k : Fin N → ℝ with strictly positive entries are included. The same k defines both ratios and repeated rates retain multiplicity.",
+          "reviewer": "site-review-xlNMLrSA2_69TddYuID8T1tmOa7x9Oafedy9sjtJ-wE",
+          "scope": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions.",
+          "source_statement": "Ptaszyński, arXiv:2204.08421v4, Section III E 1, page 8, Eq. (78), upper branch, and Fig. 6. The manuscript asks for the universal inequality suggested by that endpoint and its least-upper-bound formulation."
+        },
+        "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+        "domains": "Arbitrary positive real forward rates on every finite oriented cycle of at least two phases. R_1 and R_2 are positive on this domain, so the divisions coincide with ordinary cumulant normalization.",
+        "evidence": {
+          "audit_sha256": "beb28a4f2cfe239a25fafc340644936f6e899e6f4e576141d0801cf63bd8d274",
+          "owner_pull_request": 1,
+          "proposal_sha256": "96678ec1974d22e8e5a6600284cdcde57d6b42879aea4718e6abc5ccee69e4da"
+        },
+        "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+        "preparer": "site-publication-88d5108efd4aa36202b20be92e60eceeeeb3c435",
+        "reviewer": "site-review-xlNMLrSA2_69TddYuID8T1tmOa7x9Oafedy9sjtJ-wE",
+        "source_sha256": "d0a7eb96b4b51a585af711e519b8e3e6b1f2712c29902d1c8becbeba2ba3e561",
+        "target_digest": "930c45fc1ea3017ff314029b78cc8ca31e76f30f92a4af4ef410e08f55b05d29"
+      },
       "source": {
         "authors": [
           "Krzysztof Ptaszyński"
@@ -34,7 +58,7 @@
         "revision": "88d5108efd4aa36202b20be92e60eceeeeb3c435",
         "sha256": "d0a7eb96b4b51a585af711e519b8e3e6b1f2712c29902d1c8becbeba2ba3e561"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "930c45fc1ea3017ff314029b78cc8ca31e76f30f92a4af4ef410e08f55b05d29"
     }
   }
