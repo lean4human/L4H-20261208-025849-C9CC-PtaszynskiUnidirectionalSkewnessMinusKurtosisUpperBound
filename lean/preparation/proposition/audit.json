@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "positive-forward-rate-domain",
+      "conclusion": "These hypotheses define the full all-rate domain.",
+      "definitions": "Fin N enumerates the forward rates with multiplicity.",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "N≥2 and every vector entry is strictly positive.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "N is universally quantified over naturals and k over Fin N → ℝ.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "reciprocal-rate-power-sums",
+      "conclusion": "R_j agrees with the waiting-time power sums for j=1,2,3,4.",
+      "definitions": "The Lean sum uses the j-th power of the reciprocal of k_i.",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "All denominators needed by the ratios are positive on the admissible domain.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "The sum runs over every index i of the same vector k.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "scaled-current-skewness",
+      "conclusion": "The Lean expression matches the scaled-current ratio S.",
+      "definitions": "Cumulant 3 divided by cumulant 1 gives 3R_2²/R_1⁴−2R_3/R_1³.",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "The positive rates give R_1>0.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "The expression applies to any admissible finite vector.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "scaled-current-kurtosis",
+      "conclusion": "The Lean expression matches the scaled-current ratio K.",
+      "definitions": "Cumulant 4 divided by cumulant 2 gives 15R_2²/R_1⁴−20R_3/R_1³+6R_4/(R_1²R_2).",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "The positive rates give R_1,R_2>0.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "The expression applies to any admissible finite vector.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "universal-upper-inequality",
+      "conclusion": "For each admissible vector S(k)−K(k)≤B.",
+      "definitions": "S and K use the same vector and are subtracted in the order shown in Eq. (78).",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "The sole rate constraint is strict coordinatewise positivity.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "The inequality quantifies over every N≥2 and admissible k.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "sharp-upper-endpoint",
+      "conclusion": "This is Eq. (78)'s upper endpoint.",
+      "definitions": "Lean uses the positive square root of 17 and the plus sign before 51√17.",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "The source obtains this endpoint as the one-exceptional-rate asymptotic value.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "B is common to all dimensions and rates.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=2 is included as two successive oriented phases with one marked winding crossing. N=0, N=1 and zero or negative rates lie outside the domain. Saturation is expressed as global least upper bound across unbounded finite sizes.",
+      "clause": "least-upper-bound-of-actual-values",
+      "conclusion": "IsLUB states that B bounds the set and lies below every other upper bound.",
+      "definitions": "The set contains exactly s=S(k)−K(k) from a concrete admissible vector.",
+      "dependencies": "The fixed target imports Mathlib for square roots, finite sums and IsLUB. The candidate proof uses only the pinned TrureTuring theorem at e06a13acafb2078b0f9de23b9d7aeb845b287ea0. Local Lean 4.35.0 recompilation found only propext, Classical.choice and Quot.sound in its axiom closure.",
+      "hypotheses": "Every witness has strictly positive entries and uses the same vector for both ratios.",
+      "nonvacuity": "The N=2 vector (1,1) is admissible. For sharpness, with u=(9+√17)/16 and N=m+2, rates 1/u and (m+1)/(1−u) repeated m+1 times are strictly positive and give actual values tending to B.",
+      "quantifiers": "Membership in the value set existentially quantifies over all finite N≥2 and admissible k.",
+      "scope_and_credit": "The registration covers the unidirectional unicyclic winding-current upper endpoint. Eq. (78), Fig. 6 and the Appendix fix the S−K orientation. Eq. (23) reverses the order in its rounded introductory display. The lower endpoint, fixed-size optimization and the classification of extremal topologies are distinct questions. Krzysztof Ptaszyński derived the endpoint within the one-exceptional-rate family and reported numerical evidence for the proposed extremal topology. The pinned TrureTuring theorem UnicyclicSkewnessMinusKurtosisUpperBound.result establishes the universal inequality and sharpness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "96678ec1974d22e8e5a6600284cdcde57d6b42879aea4718e6abc5ccee69e4da",
+  "repository": "lean4human/L4H-20261208-025849-C9CC-PtaszynskiUnidirectionalSkewnessMinusKurtosisUpperBound",
+  "reviewer_operation": "site-review-xlNMLrSA2_69TddYuID8T1tmOa7x9Oafedy9sjtJ-wE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen English and Chinese texts agree with the Lean statement on the ratios, arbitrary positive real forward rates, every finite size N≥2, S−K direction, exact upper endpoint and sharpness over the actual value set. This captures the specified upper-endpoint subquestion. The source's Appendix analytically treats the one-exceptional-rate family and describes the general extremal topology as numerically conjectured. Eq. (78) and Fig. 6 fix the orientation of the detailed result. The TrureTuring proof establishes the full registered conjunction by proving an upper bound for all normalized positive vectors and approaching it with concrete admissible vectors.",
+  "source_digest": "d0a7eb96b4b51a585af711e519b8e3e6b1f2712c29902d1c8becbeba2ba3e561",
+  "target_id": "proposition"
+}
