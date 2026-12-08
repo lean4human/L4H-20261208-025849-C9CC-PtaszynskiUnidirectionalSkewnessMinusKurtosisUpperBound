@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-025849-C9CC-PtaszynskiUnidirectionalSkewnessMinusKurtosisUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $N\\ge 2$ be a finite cycle size and let $k=(k_1,\\ldots,k_N)$ be its strictly positive forward rates. Define the ratios of the third to the first and of the fourth to the second scaled cumulants of the winding current by\n\n$$\nR_j(k)=\\sum_{i=1}^N k_i^{-j},\\qquad\nS(k)=\\frac{3R_2(k)^2}{R_1(k)^4}-\\frac{2R_3(k)}{R_1(k)^3},\\qquad\nK(k)=\\frac{15R_2(k)^2}{R_1(k)^4}-\\frac{20R_3(k)}{R_1(k)^3}\n       +\\frac{6R_4(k)}{R_1(k)^2R_2(k)}.\n$$\nProve that every such rate vector satisfies\n\n$$\nS(k)-K(k)\\le B,\\qquad B=\\frac{3(107+51\\sqrt{17})}{2048}.\n$$\nProve also that $B$ is the least upper bound of the set of all actual values $S(k)-K(k)$ over these rate vectors and all finite cycle sizes.",
+          "title": "Ptaszyński’s sharp upper bound on skewness minus kurtosis in a unidirectional cycle",
+          "value": "The bound restricts the joint scaled current-cumulant ratios of a positive unidirectional cycle. The least-upper-bound clause determines the optimal constant across all finite cycle sizes."
+        },
+        "zh": {
+          "statement": "设单向循环的有限大小为 $N\\ge 2$，顺向速率向量为 $k=(k_1,\\ldots,k_N)$，每个速率均严格为正。绕行电流的三阶与一阶标度累积量之比以及四阶与二阶标度累积量之比分别为\n\n$$\nR_j(k)=\\sum_{i=1}^N k_i^{-j},\\qquad\nS(k)=\\frac{3R_2(k)^2}{R_1(k)^4}-\\frac{2R_3(k)}{R_1(k)^3},\\qquad\nK(k)=\\frac{15R_2(k)^2}{R_1(k)^4}-\\frac{20R_3(k)}{R_1(k)^3}\n       +\\frac{6R_4(k)}{R_1(k)^2R_2(k)}.\n$$\n证明每个这样的速率向量都满足\n\n$$\nS(k)-K(k)\\le B,\\qquad B=\\frac{3(107+51\\sqrt{17})}{2048}.\n$$\n并证明 $B$ 是所有有限循环大小和相应正速率向量给出的实际差值 $S(k)-K(k)$ 的上确界。",
+          "title": "Ptaszyński 单向循环偏度减峰度的尖锐上界",
+          "value": "该界约束正速率单向循环的两个标度电流累积量比值之差。上确界条件确定了所有有限循环大小共用的最优常数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Krzysztof Ptaszyński"
+        ],
+        "locator": "arXiv:2204.08421v4, §III E 1, p. 8, Eq. (78), upper branch, and Fig. 6. The ratios are defined in Eqs. (3)–(4) and evaluated using Appendix Eqs. (A.1)–(A.10).",
+        "path": "README.md",
+        "prior_credit": "Krzysztof Ptaszyński obtained the analytic upper endpoint and its asymptotic parameter for one exceptional rate amid equal rates. The paper supports the proposed extremal topology numerically. At the pinned TrureTuring revision, UnicyclicSkewnessMinusKurtosisUpperBound.result supplies a formal proof of the universal inequality for arbitrary positive real rate vectors and the least-upper-bound clause, via an explicit family of actual positive rates.",
+        "revision": "88d5108efd4aa36202b20be92e60eceeeeb3c435",
+        "sha256": "d0a7eb96b4b51a585af711e519b8e3e6b1f2712c29902d1c8becbeba2ba3e561"
+      },
+      "state": "preparing",
+      "target_digest": "930c45fc1ea3017ff314029b78cc8ca31e76f30f92a4af4ef410e08f55b05d29"
+    }
+  }
 }
